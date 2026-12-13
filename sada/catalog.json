@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797184005855,
+ "updatedAt": 1797184018879,
  "items": [
   {
    "id": "1797167171782-qqtxze",
@@ -97,7 +97,7 @@
    "title": "الهمت من ثوب العفاف جميلا | قمر الحجاب | روعه 💜",
    "artist": "تسجيلات ابو المثنى",
    "description": null,
-   "category": "other",
+   "category": "anasheed",
    "audioUrl": "https://akowdnet-beep.github.io/akowdnet/sada/audio/1792317758536-wc4v9i.mp3",
    "coverUrl": "https://akowdnet-beep.github.io/akowdnet/sada/covers/1792317758536-wc4v9i.jpg",
    "storagePath": "sada/audio/1792317758536-wc4v9i.mp3",
@@ -108,7 +108,8 @@
    "published": true,
    "source": "upload",
    "createdAt": 1792317773549,
-   "updatedAt": 1792317773549
+   "updatedAt": 1797184016555,
+   "featured": false
   },
   {
    "id": "1792317141346-u5uqrk",
