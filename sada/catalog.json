@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797184018879,
+ "updatedAt": 1797184038991,
  "items": [
   {
    "id": "1797167171782-qqtxze",
@@ -227,7 +227,7 @@
    "title": "اجمل انشودة دينية عن الزوجة/H/......",
    "artist": "زهـಿـرة آلنرجــಿـسH",
    "description": null,
-   "category": "other",
+   "category": "anasheed",
    "audioUrl": "https://akowdnet-beep.github.io/akowdnet/sada/audio/1792308657139-molpoz.mp3",
    "coverUrl": "https://akowdnet-beep.github.io/akowdnet/sada/covers/1792308657139-molpoz.jpg",
    "storagePath": "sada/audio/1792308657139-molpoz.mp3",
@@ -238,7 +238,8 @@
    "published": true,
    "source": "upload",
    "createdAt": 1792308662793,
-   "updatedAt": 1792308662793
+   "updatedAt": 1797184035266,
+   "featured": false
   },
   {
    "id": "1792308584205-dpkuj9",
