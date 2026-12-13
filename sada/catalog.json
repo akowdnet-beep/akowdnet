@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797183826553,
+ "updatedAt": 1797184005855,
  "items": [
   {
    "id": "1797167171782-qqtxze",
@@ -115,7 +115,7 @@
    "title": "أكفّ العَطاء| روحٌ وريحان١",
    "artist": "مقرأة لا أبرح حتى أبلغ",
    "description": null,
-   "category": "other",
+   "category": "anasheed",
    "audioUrl": "https://akowdnet-beep.github.io/akowdnet/sada/audio/1792317141346-u5uqrk.mp3",
    "coverUrl": "https://akowdnet-beep.github.io/akowdnet/sada/covers/1792317141346-u5uqrk.jpg",
    "storagePath": "sada/audio/1792317141346-u5uqrk.mp3",
@@ -126,7 +126,7 @@
    "published": true,
    "source": "upload",
    "createdAt": 1792317163658,
-   "updatedAt": 1797165900016,
+   "updatedAt": 1797184002878,
    "featured": true
   },
   {
