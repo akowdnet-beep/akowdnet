@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": 1797167191530,
+ "updatedAt": 1797183812164,
  "items": [
   {
    "id": "1797167171782-qqtxze",
@@ -170,7 +170,7 @@
    "title": "لاح السّرُور|كلمات: حرف الشجن | أداء: هيثم الملحاني",
    "artist": "غَيمة فُنون",
    "description": null,
-   "category": "quran",
+   "category": "anasheed",
    "audioUrl": "https://akowdnet-beep.github.io/akowdnet/sada/audio/1792316777944-4br5ok.mp3",
    "coverUrl": "https://akowdnet-beep.github.io/akowdnet/sada/covers/1792316777944-4br5ok.jpg",
    "storagePath": "sada/audio/1792316777944-4br5ok.mp3",
@@ -181,7 +181,8 @@
    "published": true,
    "source": "upload",
    "createdAt": 1792316801865,
-   "updatedAt": 1792316801865
+   "updatedAt": 1797183810097,
+   "featured": false
   },
   {
    "id": "1792310242780-ybgij3",
