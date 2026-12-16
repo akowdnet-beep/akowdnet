@@ -7,7 +7,13 @@
       "size": 25,
       "date": 1797410650872,
       "path": "sada/pdf-studio/users/JidwJrlgf1ajrgmTCs5t6CwQttK2/files/bafd0d64-a321-4530-aca6-a2a64aae8fe0.csv",
-      "versions": [],
+      "versions": [
+        {
+          "ts": 1797410650872,
+          "path": "sada/pdf-studio/users/JidwJrlgf1ajrgmTCs5t6CwQttK2/files/bafd0d64-a321-4530-aca6-a2a64aae8fe0.csv",
+          "size": 25
+        }
+      ],
       "encrypted": true
     },
     {
@@ -168,5 +174,5 @@
       "trashed": false
     }
   ],
-  "updated": 1797410654046
+  "updated": 1797410658880
 }
